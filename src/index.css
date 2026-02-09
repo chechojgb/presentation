@@ -1,2 +1,18 @@
 @import "tailwindcss";
 
+:root {
+  /* Marca */
+  --primary: #6366f1;    /* Violeta/Azul */
+  --primary-hover: #4f46e5;
+  --secondary: #8b5cf6;  /* Morado */
+  
+  /* UI / Neutros */
+  --bg-main: #f8fafc;
+  --text-main: #1e293b;
+  --border-color: #e2e8f0;
+  --white: #ffffff;
+  
+  /* Radio y Sombra */
+  --radius: 8px;
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
