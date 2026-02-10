@@ -24,7 +24,7 @@ const slides = [
     title: 'NEW HOBBY',
     phrase: 'Chapter II: Digital architectures.',
     bg: '#1a3d2e',
-    img: '/images/minecraft.png'
+    img: '/images/losDosh.jpeg'
   },
   {
     id: '04',
